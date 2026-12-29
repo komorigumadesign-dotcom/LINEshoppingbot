@@ -1,0 +1,8 @@
+# このファイルを .dev.vars にコピーして値を入れる（.dev.vars はgitに入らない）
+LINE_CHANNEL_SECRET=
+LINE_CHANNEL_ACCESS_TOKEN=
+SPREADSHEET_ID=
+# サービスアカウント鍵JSONを「1行に圧縮」して入れる（手順書参照）
+GOOGLE_SERVICE_ACCOUNT_JSON=
+# ステップ2で使用
+# DOC_ID=

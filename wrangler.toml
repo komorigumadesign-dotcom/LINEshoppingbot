@@ -1,0 +1,6 @@
+name = "family-line-bot"
+main = "src/index.ts"
+compatibility_date = "2025-01-01"
+
+# シークレット（LINE_CHANNEL_SECRET など）はここに書かない。
+# 本番: `npx wrangler secret put 名前` / ローカル: .dev.vars に書く（どちらもgit管理外）
